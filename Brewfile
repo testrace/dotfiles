@@ -49,6 +49,7 @@ brew "shellcheck"
 brew "hashicorp/tap/terraform"
 brew "ansible"
 cask "godot"
+brew "imagemagick"
 
 # macOS 앱
 cask "raycast"
