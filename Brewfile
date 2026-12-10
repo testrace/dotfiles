@@ -49,13 +49,12 @@ brew "shellcheck"
 brew "hashicorp/tap/terraform"
 brew "ansible"
 cask "godot"
-brew "imagemagick"
+brew "cloudflare-wrangler"
 
 # macOS 앱
 cask "raycast"
 cask "tailscale-app"
 cask "nikitabobko/tap/aerospace"
-cask "krita"
 
 # 폰트
 cask "font-jetbrains-mono-nerd-font"
