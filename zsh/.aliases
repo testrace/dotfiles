@@ -1,10 +1,16 @@
 # 기본 별칭
 alias vi='nvim'
 alias vim='nvim'
-alias ls='eza'
 alias ll='eza -la'
-alias cat='bat'
-alias cd='z'
+
+# Claude Code는 이 alias를 스냅샷으로 떠서 Bash 도구에 적용한다.
+# eza/bat/z는 원본과 옵션, 실패 동작이 달라 에이전트 명령이 깨지므로 제외한다.
+# (예: ls -t 실패, 없는 경로로 cd 하면 방문 기록의 다른 폴더로 이동)
+if [[ -z "$CLAUDECODE" ]]; then
+  alias ls='eza'
+  alias cat='bat'
+  alias cd='z'
+fi
 
 # Git aliases (oh-my-zsh style)
 alias gst='git status'
