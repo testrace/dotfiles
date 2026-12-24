@@ -39,3 +39,5 @@ type = "plugin_action"
 command = "herdr-file-viewer.open-file-viewer-at-tab"
 description = "open file viewer at… (tab)"     # same popup, opens a new tab
 
+[experimental]
+kitty_graphics = true
